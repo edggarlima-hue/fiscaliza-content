@@ -22,13 +22,13 @@
     }
   ],
   "app": {
-    "latest_version": "1.0.32",
-    "build_number": 114,
+    "latest_version": "1.0.33",
+    "build_number": 115,
     "minimum_supported_version": "1.0.1",
-    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.32/fiscaliza-1.0.32.apk",
-    "release_notes": "Novo aviso de atualização ao abrir o app (com o que há de novo), atualização obrigatória que bloqueia o uso e pedido de permissão de notificações no começo do uso.",
+    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.33/fiscaliza-1.0.33.apk",
+    "release_notes": "Corrige falha ao abrir em celulares de 32 bits (o app fechava logo apos atualizar). Inclui suporte a todos os aparelhos Android.",
     "mandatory": false,
-    "sha256": "8cd72a40143ef76b55e0251894e8f1f9f71d24935de1a92489c63e8fc45e6f8c",
-    "size_bytes": 148612495
+    "sha256": "9189c52f279247c1355b8041c5ebf6dcea38e0dcb9f39425f8132a2b9f254080",
+    "size_bytes": 170321441
   }
 }
