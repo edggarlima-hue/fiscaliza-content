@@ -22,13 +22,13 @@
     }
   ],
   "app": {
-    "latest_version": "1.0.33",
-    "build_number": 115,
+    "latest_version": "1.0.35",
+    "build_number": 117,
     "minimum_supported_version": "1.0.1",
-    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.33/fiscaliza-1.0.33.apk",
-    "release_notes": "Corrige falha ao abrir em celulares de 32 bits (o app fechava logo apos atualizar). Inclui suporte a todos os aparelhos Android.",
+    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.35/fiscaliza-1.0.35.apk",
+    "release_notes": "Novo visual Azul Marinho, mais fácil de ler no modo claro e no escuro. Libera o painel BOAT e o Localiza-BAT para quem abre pelo app Fiscaliza. Atualização opcional: toque em Baixar e instalar.",
     "mandatory": false,
-    "sha256": "9189c52f279247c1355b8041c5ebf6dcea38e0dcb9f39425f8132a2b9f254080",
+    "sha256": "7a8bf78d6962edef8a8ca1dad3ac4bea2ab8f81b3b99c50ae679a8b05828ea15",
     "size_bytes": 170321441
   }
 }
