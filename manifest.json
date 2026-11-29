@@ -22,13 +22,13 @@
     }
   ],
   "app": {
-    "latest_version": "1.0.35",
-    "build_number": 117,
+    "latest_version": "1.0.36",
+    "build_number": 120,
     "minimum_supported_version": "1.0.1",
-    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.35/fiscaliza-1.0.35.apk",
-    "release_notes": "Novo visual Azul Marinho, mais fácil de ler no modo claro e no escuro. Libera o painel BOAT e o Localiza-BAT para quem abre pelo app Fiscaliza. Atualização opcional: toque em Baixar e instalar.",
+    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.36/fiscaliza-1.0.36.apk",
+    "release_notes": "Código de acesso mais fácil: dá para corrigir e colar do WhatsApp. App mais leve e libera espaço ao atualizar. Links do Localiza e do formulário BAT abrem direto pelo app.",
     "mandatory": false,
-    "sha256": "7a8bf78d6962edef8a8ca1dad3ac4bea2ab8f81b3b99c50ae679a8b05828ea15",
-    "size_bytes": 170321441
+    "sha256": "b1334baa03e8d4ac81e1712c9f93b43d39494e1776d21ced58db4fc5703604d6",
+    "size_bytes": 117278444
   }
 }
