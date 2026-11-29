@@ -22,13 +22,13 @@
     }
   ],
   "app": {
-    "latest_version": "1.0.36",
-    "build_number": 120,
+    "latest_version": "1.0.37",
+    "build_number": 121,
     "minimum_supported_version": "1.0.1",
-    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.36/fiscaliza-1.0.36.apk",
-    "release_notes": "Código de acesso mais fácil: dá para corrigir e colar do WhatsApp. App mais leve e libera espaço ao atualizar. Links do Localiza e do formulário BAT abrem direto pelo app.",
+    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.37/fiscaliza-1.0.37.apk",
+    "release_notes": "Novos links do Localiza BAT e do Formulário Digital BAT, abrindo direto pelo app. Atualização opcional: toque em Baixar e instalar.",
     "mandatory": false,
-    "sha256": "b1334baa03e8d4ac81e1712c9f93b43d39494e1776d21ced58db4fc5703604d6",
-    "size_bytes": 117278444
+    "sha256": "f6f717cec339becf976b40bb317deaea75984d7bd7c870750a9d5bcdb9806b8a",
+    "size_bytes": 117933672
   }
 }
