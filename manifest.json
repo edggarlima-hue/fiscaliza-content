@@ -22,13 +22,13 @@
     }
   ],
   "app": {
-    "latest_version": "1.0.37",
-    "build_number": 121,
+    "latest_version": "1.0.38",
+    "build_number": 122,
     "minimum_supported_version": "1.0.1",
-    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.37/fiscaliza-1.0.37.apk",
-    "release_notes": "Novos links do Localiza BAT e do Formulário Digital BAT, abrindo direto pelo app. Atualização opcional: toque em Baixar e instalar.",
+    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.38/fiscaliza-1.0.38.apk",
+    "release_notes": "Nova atualização disponível. Toque em Baixar e instalar.",
     "mandatory": false,
-    "sha256": "f6f717cec339becf976b40bb317deaea75984d7bd7c870750a9d5bcdb9806b8a",
-    "size_bytes": 117933672
+    "sha256": "ecc509e6ccd5519b64e8454df99bc9dcd4e24109f4a446455116fe531207f819",
+    "size_bytes": 117966440
   }
 }
