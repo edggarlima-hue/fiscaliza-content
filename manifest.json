@@ -25,13 +25,13 @@
     }
   ],
   "app": {
-    "latest_version": "1.0.38",
-    "build_number": 122,
+    "latest_version": "1.0.47",
+    "build_number": 131,
     "minimum_supported_version": "1.0.1",
-    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.38/fiscaliza-1.0.38.apk",
+    "download_url": "https://github.com/edggarlima-hue/fiscaliza-content/releases/download/v1.0.47/fiscaliza-1.0.47.apk",
     "release_notes": "Nova atualização disponível. Toque em Baixar e instalar.",
     "mandatory": false,
-    "sha256": "ecc509e6ccd5519b64e8454df99bc9dcd4e24109f4a446455116fe531207f819",
-    "size_bytes": 117966440
+    "sha256": "92afd42d43f6da7423c2557df13b1820543b497a9104c1b219420b971f5865b5",
+    "size_bytes": 118458224
   }
 }
