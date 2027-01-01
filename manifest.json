@@ -1,17 +1,13 @@
 {
   "manifest_version": 1,
-  "revoked_codes": [
-    "fcb27afc2c664451c350c88e61722bfd91c12857d0160f9d630723c4aa14a294",
-    "4e7ac4989010e1bbf142190137a5bbd167cc8c6606121669df83d706aefdcf2a"
-  ],
-  "generated_at": "2026-10-27T16:42:05.230288+00:00",
+  "generated_at": "2027-01-01T14:27:33.690815+00:00",
   "documents": [
     {
       "id": "ctb",
       "name": "CTB — Código de Trânsito Brasileiro",
-      "version": 3,
-      "hash": "9ce7c5150261a0953a742143b1705efb4cdef65f46b5c84bb4de8ff8611b37dc",
-      "size_bytes": 789873,
+      "version": 4,
+      "hash": "5d562d0a367acc4cd31dceac267a9932841d64f960b2392cbffa4711cf3bf013",
+      "size_bytes": 791087,
       "download_url": "https://raw.githubusercontent.com/edggarlima-hue/fiscaliza-content/main/content/ctb.html",
       "min_app_version": "1.0.24"
     },
@@ -24,6 +20,10 @@
       "download_url": "https://raw.githubusercontent.com/edggarlima-hue/fiscaliza-content/main/content/mbft.json",
       "min_app_version": "1.0.24"
     }
+  ],
+  "revoked_codes": [
+    "fcb27afc2c664451c350c88e61722bfd91c12857d0160f9d630723c4aa14a294",
+    "4e7ac4989010e1bbf142190137a5bbd167cc8c6606121669df83d706aefdcf2a"
   ],
   "app": {
     "latest_version": "1.0.48",
